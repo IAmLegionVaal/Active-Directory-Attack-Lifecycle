@@ -2,6 +2,10 @@
 
 An evidence-driven purple-team research and incident-response reference based on seven screenshots of a GROUPP.LOCAL lab case. Designed for an isolated, authorised Windows AD DS lab or a scoped defensive assessment. No password recovery, ticket forging, credential replay or remote execution tooling is included. All exercise records are synthetic. No credentials or raw ticket material from the screenshots are redistributed.
 
+## Hands-on commands
+
+Open the [practical PowerShell command reference](docs/12-command-reference.md) for copyable commands, host prerequisites, expected observations, audit checks and troubleshooting. It covers local authorised security assessment, incident triage and safe execution telemetry, not credential extraction or forged-ticket execution.
+
 ## Start here
 
 1. Read [scope and lab](docs/00-scope-and-lab.md).
