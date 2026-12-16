@@ -2,6 +2,10 @@
 
 An evidence-driven purple-team research and incident-response reference based on seven screenshots of a GROUPP.LOCAL lab case. Designed for an isolated, authorised Windows AD DS lab or a scoped defensive assessment. No password recovery, ticket forging, credential replay or remote execution tooling is included. All exercise records are synthetic. No credentials or raw ticket material from the screenshots are redistributed.
 
+## Hands-on lab (start here)
+
+Follow the [lab guide](labs/README.md) for a four-host topology, [Linux client commands](labs/client-validation.md) using Nmap, ldapsearch, smbclient and Kerberos, and [offline evidence exercises](labs/offline-evidence.md) for GPP and ticket analysis. These use known lab resources and normal authentication. The source-case chapters explain offensive techniques and their evidence limits; credential theft, ticket forgery and remote compromise commands are not included.
+
 ## Hands-on commands
 
 Open the [practical PowerShell command reference](docs/12-command-reference.md) for copyable commands, host prerequisites, expected observations, audit checks and troubleshooting. It covers local authorised security assessment, incident triage and safe execution telemetry, not credential extraction or forged-ticket execution.
@@ -17,6 +21,7 @@ Open the [practical PowerShell command reference](docs/12-command-reference.md) 
 ```bash
 python -m unittest discover -s tests -v
 python tools/analyze_fixture.py fixtures/lab-events.json
+python tools/gpp_fixture_check.py
 ```
 
 Python 3.10+; standard library only. No network access, domain credentials or privileges are needed for the exercise. The tool is a teaching heuristic, not a production SIEM or compromise verdict.
