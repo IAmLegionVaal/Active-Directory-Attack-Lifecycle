@@ -1,0 +1,51 @@
+[
+  {
+    "synthetic": true,
+    "event_id": 5145,
+    "record": "S1",
+    "timestamp": "2026-01-01T09:00:00Z",
+    "classified_backup": true,
+    "identity_class": "guest",
+    "result": "allowed"
+  },
+  {
+    "synthetic": true,
+    "event_id": 4769,
+    "record": "S2",
+    "timestamp": "2026-01-01T09:01:00Z",
+    "client": "LAB-WS",
+    "account": "lab-user",
+    "service": "lab-service-0",
+    "encryption": "0x17",
+    "result": "success"
+  },
+  {
+    "synthetic": true,
+    "event_id": 4769,
+    "record": "S3",
+    "timestamp": "2026-01-01T09:01:01Z",
+    "client": "LAB-WS",
+    "account": "lab-user",
+    "service": "lab-service-1",
+    "encryption": "0x17",
+    "result": "success"
+  },
+  {
+    "synthetic": true,
+    "event_id": 4769,
+    "record": "S4",
+    "timestamp": "2026-01-01T09:01:02Z",
+    "client": "LAB-WS",
+    "account": "lab-user",
+    "service": "lab-service-2",
+    "encryption": "0x17",
+    "result": "success"
+  },
+  {
+    "synthetic": true,
+    "event_id": 4625,
+    "record": "S5",
+    "timestamp": "2026-01-01T09:02:00Z",
+    "authentication": "Kerberos"
+  }
+]

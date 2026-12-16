@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.evtx
+*.ccache
+*.kirbi
+*.pcap
+*.pcapng
+*.dmp
+*.log
+private-evidence/
+exports/
